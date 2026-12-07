@@ -1,5 +1,6 @@
 # NEXUS-7 — Cyberpunk Drone Lab
 ### Interactive Graphics Course Project · Sapienza University of Rome
+## https://zjoker10.github.io/Drone_Lab_V2/
 
 ![Three.js](https://img.shields.io/badge/Three.js-r128-00ffff?style=flat-square&logo=threedotjs)
 ![WebGL](https://img.shields.io/badge/WebGL-2.0-ff00aa?style=flat-square)
@@ -135,5 +136,5 @@ All animations are pure JavaScript — no imported keyframe data:
 ## Author
 
 **Zeyad Kandil**  
-MSc Machine Learning — Sapienza University of Rome  
+MSc AI and Robotics — Sapienza University of Rome  
 BSc Mechatronics Engineering — Tanta University  
